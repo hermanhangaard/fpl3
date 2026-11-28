@@ -10,7 +10,7 @@
    ],
    "chip": null,
    "fornavn": "Hans Christian",
-   "gw_poeng": 4,
+   "gw_poeng": 14,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Isak",
@@ -34,14 +34,12 @@
     {
      "kaptein": false,
      "lag_kode": 2,
-     "motstander": [
-      "COV (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Muharemović",
-     "poeng": 0,
+     "poeng": 8,
      "posisjon": 2,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     },
@@ -142,14 +140,12 @@
     {
      "kaptein": false,
      "lag_kode": 7,
-     "motstander": [
-      "IPS (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "N.Jackson",
-     "poeng": 0,
+     "poeng": 2,
      "posisjon": 10,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": true
     },
@@ -212,14 +208,12 @@
     {
      "kaptein": false,
      "lag_kode": 9,
-     "motstander": [
-      "LEE (A)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Thomas",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 15,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     }
@@ -231,7 +225,7 @@
    "bytter": [],
    "chip": null,
    "fornavn": "Magnus Nordby",
-   "gw_poeng": 2,
+   "gw_poeng": 9,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "De Cuyper",
@@ -297,14 +291,12 @@
     {
      "kaptein": false,
      "lag_kode": 2,
-     "motstander": [
-      "COV (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Bogle",
-     "poeng": 0,
+     "poeng": 5,
      "posisjon": 5,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": true
     },
@@ -365,14 +357,12 @@
     {
      "kaptein": false,
      "lag_kode": 7,
-     "motstander": [
-      "IPS (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "N.Jackson",
-     "poeng": 0,
+     "poeng": 2,
      "posisjon": 10,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": false
     },
@@ -421,14 +411,12 @@
     {
      "kaptein": false,
      "lag_kode": 94,
-     "motstander": [
-      "MUN (A)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Schade",
-     "poeng": 0,
+     "poeng": 6,
      "posisjon": 14,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -463,7 +451,7 @@
    ],
    "chip": null,
    "fornavn": "Morten",
-   "gw_poeng": 2,
+   "gw_poeng": 23,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Calvert-Lewin",
@@ -515,14 +503,12 @@
     {
      "kaptein": false,
      "lag_kode": 2,
-     "motstander": [
-      "COV (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Bogle",
-     "poeng": 0,
+     "poeng": 5,
      "posisjon": 4,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     },
@@ -597,28 +583,24 @@
     {
      "kaptein": false,
      "lag_kode": 7,
-     "motstander": [
-      "IPS (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "N.Jackson",
-     "poeng": 0,
+     "poeng": 2,
      "posisjon": 10,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": true
     },
     {
      "kaptein": true,
      "lag_kode": 2,
-     "motstander": [
-      "COV (H)"
-     ],
+     "motstander": null,
      "mult": 2,
      "navn": "Calvert-Lewin",
-     "poeng": 0,
+     "poeng": 14,
      "posisjon": 11,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": false
     },
@@ -686,7 +668,7 @@
    "bytter": [],
    "chip": null,
    "fornavn": "Arif",
-   "gw_poeng": 2,
+   "gw_poeng": 27,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Muharemović",
@@ -738,14 +720,12 @@
     {
      "kaptein": true,
      "lag_kode": 2,
-     "motstander": [
-      "COV (H)"
-     ],
+     "motstander": null,
      "mult": 2,
      "navn": "Muharemović",
-     "poeng": 0,
+     "poeng": 16,
      "posisjon": 4,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     },
@@ -764,14 +744,12 @@
     {
      "kaptein": false,
      "lag_kode": 1,
-     "motstander": [
-      "BRE (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "B.Fernandes",
-     "poeng": 0,
+     "poeng": 4,
      "posisjon": 6,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": true
     },
@@ -806,14 +784,12 @@
     {
      "kaptein": false,
      "lag_kode": 40,
-     "motstander": [
-      "AVL (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Emersonn",
-     "poeng": 0,
+     "poeng": 5,
      "posisjon": 9,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": false
     },
@@ -846,9 +822,7 @@
     {
      "kaptein": false,
      "lag_kode": 2,
-     "motstander": [
-      "COV (H)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Zetterer",
      "poeng": 0,
@@ -916,7 +890,7 @@
    ],
    "chip": null,
    "fornavn": "Tobias",
-   "gw_poeng": 0,
+   "gw_poeng": 4,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Haaland",
@@ -996,14 +970,12 @@
     {
      "kaptein": false,
      "lag_kode": 1,
-     "motstander": [
-      "BRE (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "B.Fernandes",
-     "poeng": 0,
+     "poeng": 4,
      "posisjon": 6,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -1094,14 +1066,12 @@
     {
      "kaptein": false,
      "lag_kode": 40,
-     "motstander": [
-      "AVL (H)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Diop",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 13,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     },
@@ -1122,9 +1092,7 @@
     {
      "kaptein": false,
      "lag_kode": 7,
-     "motstander": [
-      "IPS (A)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "A.García",
      "poeng": 0,
@@ -1154,7 +1122,7 @@
    ],
    "chip": null,
    "fornavn": "Erik",
-   "gw_poeng": 2,
+   "gw_poeng": 12,
    "har_beste_gw": false,
    "har_verste_gw": true,
    "kaptein": "Isak",
@@ -1206,14 +1174,12 @@
     {
      "kaptein": false,
      "lag_kode": 2,
-     "motstander": [
-      "COV (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Muharemović",
-     "poeng": 0,
+     "poeng": 8,
      "posisjon": 4,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": true
     },
@@ -1302,14 +1268,12 @@
     {
      "kaptein": false,
      "lag_kode": 7,
-     "motstander": [
-      "IPS (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "N.Jackson",
-     "poeng": 0,
+     "poeng": 2,
      "posisjon": 11,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": false
     },
@@ -1330,28 +1294,24 @@
     {
      "kaptein": false,
      "lag_kode": 40,
-     "motstander": [
-      "AVL (H)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "O'Shea",
-     "poeng": 0,
+     "poeng": 3,
      "posisjon": 13,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     },
     {
      "kaptein": false,
      "lag_kode": 94,
-     "motstander": [
-      "MUN (A)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "M.Sangaré",
-     "poeng": 0,
+     "poeng": 3,
      "posisjon": 14,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -1382,7 +1342,7 @@
    ],
    "chip": null,
    "fornavn": "Thomas",
-   "gw_poeng": 2,
+   "gw_poeng": 7,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "N.Jackson",
@@ -1392,14 +1352,12 @@
     {
      "kaptein": false,
      "lag_kode": 1,
-     "motstander": [
-      "BRE (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Lammens",
      "poeng": 0,
      "posisjon": 1,
-     "spilt": false,
+     "spilt": true,
      "type": 1,
      "vise": false
     },
@@ -1488,14 +1446,12 @@
     {
      "kaptein": false,
      "lag_kode": 1,
-     "motstander": [
-      "BRE (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Mbeumo",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 8,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": true
     },
@@ -1516,14 +1472,12 @@
     {
      "kaptein": true,
      "lag_kode": 7,
-     "motstander": [
-      "IPS (A)"
-     ],
+     "motstander": null,
      "mult": 2,
      "navn": "N.Jackson",
-     "poeng": 0,
+     "poeng": 4,
      "posisjon": 10,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": false
     },
@@ -1558,14 +1512,12 @@
     {
      "kaptein": false,
      "lag_kode": 7,
-     "motstander": [
-      "IPS (A)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Manzambi",
-     "poeng": 0,
+     "poeng": 9,
      "posisjon": 13,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -1603,7 +1555,7 @@
    "bytter": [],
    "chip": null,
    "fornavn": "Per Olav",
-   "gw_poeng": 0,
+   "gw_poeng": 22,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Cunha",
@@ -1613,14 +1565,12 @@
     {
      "kaptein": false,
      "lag_kode": 2,
-     "motstander": [
-      "COV (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Trafford",
-     "poeng": 0,
+     "poeng": 7,
      "posisjon": 1,
-     "spilt": false,
+     "spilt": true,
      "type": 1,
      "vise": false
     },
@@ -1669,28 +1619,24 @@
     {
      "kaptein": false,
      "lag_kode": 94,
-     "motstander": [
-      "MUN (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Kayode",
-     "poeng": 0,
+     "poeng": 9,
      "posisjon": 5,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     },
     {
      "kaptein": true,
      "lag_kode": 1,
-     "motstander": [
-      "BRE (H)"
-     ],
+     "motstander": null,
      "mult": 2,
      "navn": "Cunha",
-     "poeng": 0,
+     "poeng": 2,
      "posisjon": 6,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -1711,14 +1657,12 @@
     {
      "kaptein": false,
      "lag_kode": 1,
-     "motstander": [
-      "BRE (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "B.Fernandes",
-     "poeng": 0,
+     "poeng": 4,
      "posisjon": 8,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": true
     },
@@ -1807,9 +1751,7 @@
     {
      "kaptein": false,
      "lag_kode": 94,
-     "motstander": [
-      "MUN (A)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Thiago",
      "poeng": 0,
@@ -1831,7 +1773,7 @@
    ],
    "chip": null,
    "fornavn": "Visar",
-   "gw_poeng": 4,
+   "gw_poeng": 16,
    "har_beste_gw": true,
    "har_verste_gw": false,
    "kaptein": "Haaland",
@@ -1841,28 +1783,24 @@
     {
      "kaptein": false,
      "lag_kode": 7,
-     "motstander": [
-      "IPS (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Suzuki",
-     "poeng": 0,
+     "poeng": 2,
      "posisjon": 1,
-     "spilt": false,
+     "spilt": true,
      "type": 1,
      "vise": false
     },
     {
      "kaptein": false,
      "lag_kode": 2,
-     "motstander": [
-      "COV (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Muharemović",
-     "poeng": 0,
+     "poeng": 8,
      "posisjon": 2,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     },
@@ -1963,14 +1901,12 @@
     {
      "kaptein": false,
      "lag_kode": 7,
-     "motstander": [
-      "IPS (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "N.Jackson",
-     "poeng": 0,
+     "poeng": 2,
      "posisjon": 10,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": false
     },
@@ -1991,9 +1927,7 @@
     {
      "kaptein": false,
      "lag_kode": 9,
-     "motstander": [
-      "LEE (A)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Bentley",
      "poeng": 0,
@@ -2019,14 +1953,12 @@
     {
      "kaptein": false,
      "lag_kode": 94,
-     "motstander": [
-      "MUN (A)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Kayode",
-     "poeng": 0,
+     "poeng": 9,
      "posisjon": 14,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     },
