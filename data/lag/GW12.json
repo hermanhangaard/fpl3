@@ -386,7 +386,7 @@
      "motstander": null,
      "mult": 0,
      "navn": "Ajayi",
-     "poeng": 1,
+     "poeng": 3,
      "posisjon": 15,
      "spilt": true,
      "type": 2,
@@ -604,7 +604,7 @@
    "bytter": [],
    "chip": null,
    "fornavn": "Arif",
-   "gw_poeng": 36,
+   "gw_poeng": 35,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Muharemović",
@@ -641,7 +641,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "Gvardiol",
-     "poeng": 5,
+     "poeng": 4,
      "posisjon": 3,
      "spilt": true,
      "type": 2,
@@ -1016,7 +1016,7 @@
    ],
    "chip": null,
    "fornavn": "Erik",
-   "gw_poeng": 40,
+   "gw_poeng": 42,
    "har_beste_gw": false,
    "har_verste_gw": true,
    "kaptein": "Isak",
@@ -1053,7 +1053,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "Ajayi",
-     "poeng": 1,
+     "poeng": 3,
      "posisjon": 3,
      "spilt": true,
      "type": 2,
@@ -1404,7 +1404,7 @@
      "vise": false
     }
    ],
-   "verste_gw_nr": 5
+   "verste_gw_nr": 12
   },
   "7177288": {
    "beste_gw_nr": 2,
