@@ -56,14 +56,12 @@
     {
      "kaptein": false,
      "lag_kode": 6,
-     "motstander": [
-      "FUL (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Van Hecke",
      "poeng": 0,
      "posisjon": 4,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     },
@@ -154,9 +152,7 @@
     {
      "kaptein": false,
      "lag_kode": 6,
-     "motstander": [
-      "FUL (H)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Dubravka",
      "poeng": 0,
@@ -192,14 +188,12 @@
     {
      "kaptein": false,
      "lag_kode": 54,
-     "motstander": [
-      "TOT (A)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "King",
-     "poeng": 0,
+     "poeng": 2,
      "posisjon": 15,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     }
@@ -254,14 +248,12 @@
     {
      "kaptein": false,
      "lag_kode": 6,
-     "motstander": [
-      "FUL (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Van Hecke",
      "poeng": 0,
      "posisjon": 3,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     },
@@ -364,9 +356,7 @@
     {
      "kaptein": false,
      "lag_kode": 6,
-     "motstander": [
-      "FUL (H)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Dubravka",
      "poeng": 0,
@@ -482,14 +472,12 @@
     {
      "kaptein": false,
      "lag_kode": 6,
-     "motstander": [
-      "FUL (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Van Hecke",
      "poeng": 0,
      "posisjon": 5,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     },
@@ -568,14 +556,12 @@
     {
      "kaptein": false,
      "lag_kode": 54,
-     "motstander": [
-      "TOT (A)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Leno",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 12,
-     "spilt": false,
+     "spilt": true,
      "type": 1,
      "vise": false
     },
@@ -625,7 +611,7 @@
    "fornavn": "Arif",
    "gw_poeng": 22,
    "har_beste_gw": false,
-   "har_verste_gw": false,
+   "har_verste_gw": true,
    "kaptein": "Muharemović",
    "lagnavn": "Arsenal4life",
    "trekk": 0,
@@ -811,7 +797,7 @@
      "vise": false
     }
    ],
-   "verste_gw_nr": 11
+   "verste_gw_nr": 13
   },
   "3636759": {
    "beste_gw_nr": 2,
@@ -965,9 +951,7 @@
     {
      "kaptein": false,
      "lag_kode": 6,
-     "motstander": [
-      "FUL (H)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Dubravka",
      "poeng": 0,
@@ -1022,7 +1006,7 @@
    "fornavn": "Erik",
    "gw_poeng": 51,
    "har_beste_gw": false,
-   "har_verste_gw": true,
+   "har_verste_gw": false,
    "kaptein": "Isak",
    "lagnavn": "Hulkerud FC",
    "trekk": 0,
@@ -1162,14 +1146,12 @@
     {
      "kaptein": false,
      "lag_kode": 6,
-     "motstander": [
-      "FUL (H)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Kinsky",
-     "poeng": 0,
+     "poeng": 3,
      "posisjon": 12,
-     "spilt": false,
+     "spilt": true,
      "type": 1,
      "vise": false
     },
@@ -1272,14 +1254,12 @@
     {
      "kaptein": false,
      "lag_kode": 6,
-     "motstander": [
-      "FUL (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Van Hecke",
      "poeng": 0,
      "posisjon": 4,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     },
@@ -1370,14 +1350,12 @@
     {
      "kaptein": false,
      "lag_kode": 54,
-     "motstander": [
-      "TOT (A)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Leno",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 12,
-     "spilt": false,
+     "spilt": true,
      "type": 1,
      "vise": false
     },
@@ -1418,7 +1396,7 @@
      "vise": false
     }
    ],
-   "verste_gw_nr": 12
+   "verste_gw_nr": 13
   },
   "7177288": {
    "beste_gw_nr": 2,
@@ -1613,7 +1591,7 @@
      "vise": false
     }
    ],
-   "verste_gw_nr": 7
+   "verste_gw_nr": 13
   },
   "77191": {
    "beste_gw_nr": 2,
