@@ -51,9 +51,7 @@
     {
      "kaptein": false,
      "lag_kode": 6,
-     "motstander": [
-      "HUL (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Van Hecke",
      "poeng": 0,
@@ -149,9 +147,7 @@
     {
      "kaptein": false,
      "lag_kode": 6,
-     "motstander": [
-      "HUL (A)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Dubravka",
      "poeng": 0,
@@ -204,7 +200,7 @@
    "bytter": [],
    "chip": null,
    "fornavn": "Magnus Nordby",
-   "gw_poeng": 70,
+   "gw_poeng": 79,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Barnes",
@@ -238,14 +234,12 @@
     {
      "kaptein": false,
      "lag_kode": 88,
-     "motstander": [
-      "TOT (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Ajayi",
-     "poeng": 0,
+     "poeng": 9,
      "posisjon": 3,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     },
@@ -348,9 +342,7 @@
     {
      "kaptein": false,
      "lag_kode": 6,
-     "motstander": [
-      "HUL (A)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Dubravka",
      "poeng": 0,
@@ -466,9 +458,7 @@
     {
      "kaptein": false,
      "lag_kode": 6,
-     "motstander": [
-      "HUL (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Van Hecke",
      "poeng": 0,
@@ -959,9 +949,7 @@
     {
      "kaptein": false,
      "lag_kode": 6,
-     "motstander": [
-      "HUL (A)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Dubravka",
      "poeng": 0,
@@ -1156,28 +1144,24 @@
     {
      "kaptein": false,
      "lag_kode": 6,
-     "motstander": [
-      "HUL (A)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Kinsky",
      "poeng": 0,
      "posisjon": 12,
-     "spilt": false,
+     "spilt": true,
      "type": 1,
      "vise": false
     },
     {
      "kaptein": false,
      "lag_kode": 88,
-     "motstander": [
-      "TOT (H)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Ajayi",
-     "poeng": 0,
+     "poeng": 9,
      "posisjon": 13,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     },
@@ -1276,9 +1260,7 @@
     {
      "kaptein": false,
      "lag_kode": 6,
-     "motstander": [
-      "HUL (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Van Hecke",
      "poeng": 0,
