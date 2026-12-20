@@ -5,7 +5,7 @@
    "bytter": [],
    "chip": "Triple Captain",
    "fornavn": "Hans Christian",
-   "gw_poeng": 65,
+   "gw_poeng": 93,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Haaland",
@@ -18,7 +18,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "Verbruggen",
-     "poeng": 1,
+     "poeng": 8,
      "posisjon": 1,
      "spilt": true,
      "type": 1,
@@ -42,7 +42,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "De Cuyper",
-     "poeng": 1,
+     "poeng": 14,
      "posisjon": 3,
      "spilt": true,
      "type": 2,
@@ -87,14 +87,12 @@
     {
      "kaptein": false,
      "lag_kode": 3,
-     "motstander": [
-      "MUN (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Ødegaard",
-     "poeng": 0,
+     "poeng": 2,
      "posisjon": 7,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -104,7 +102,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "Groß",
-     "poeng": 2,
+     "poeng": 8,
      "posisjon": 8,
      "spilt": true,
      "type": 3,
@@ -221,7 +219,7 @@
    ],
    "chip": null,
    "fornavn": "Magnus Nordby",
-   "gw_poeng": 49,
+   "gw_poeng": 77,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Haaland",
@@ -231,14 +229,12 @@
     {
      "kaptein": false,
      "lag_kode": 3,
-     "motstander": [
-      "MUN (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Raya",
-     "poeng": 0,
+     "poeng": 2,
      "posisjon": 1,
-     "spilt": false,
+     "spilt": true,
      "type": 1,
      "vise": false
     },
@@ -257,9 +253,7 @@
     {
      "kaptein": false,
      "lag_kode": 3,
-     "motstander": [
-      "MUN (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Calafiori",
      "poeng": 0,
@@ -274,7 +268,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "De Cuyper",
-     "poeng": 1,
+     "poeng": 14,
      "posisjon": 4,
      "spilt": true,
      "type": 2,
@@ -286,7 +280,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "Vuskovic",
-     "poeng": 1,
+     "poeng": 6,
      "posisjon": 5,
      "spilt": true,
      "type": 2,
@@ -307,14 +301,12 @@
     {
      "kaptein": false,
      "lag_kode": 3,
-     "motstander": [
-      "MUN (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Ødegaard",
-     "poeng": 0,
+     "poeng": 2,
      "posisjon": 7,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -324,7 +316,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "Groß",
-     "poeng": 2,
+     "poeng": 8,
      "posisjon": 8,
      "spilt": true,
      "type": 3,
@@ -435,7 +427,7 @@
    ],
    "chip": "Bench Boost",
    "fornavn": "Morten",
-   "gw_poeng": 96,
+   "gw_poeng": 117,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Haaland",
@@ -448,7 +440,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "Verbruggen",
-     "poeng": 1,
+     "poeng": 8,
      "posisjon": 1,
      "spilt": true,
      "type": 1,
@@ -472,7 +464,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "Vuskovic",
-     "poeng": 1,
+     "poeng": 6,
      "posisjon": 3,
      "spilt": true,
      "type": 2,
@@ -481,9 +473,7 @@
     {
      "kaptein": false,
      "lag_kode": 3,
-     "motstander": [
-      "MUN (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Calafiori",
      "poeng": 0,
@@ -519,14 +509,12 @@
     {
      "kaptein": false,
      "lag_kode": 3,
-     "motstander": [
-      "MUN (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Ødegaard",
-     "poeng": 0,
+     "poeng": 2,
      "posisjon": 7,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -548,7 +536,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "Gomez",
-     "poeng": 9,
+     "poeng": 16,
      "posisjon": 9,
      "spilt": true,
      "type": 3,
@@ -649,7 +637,7 @@
    ],
    "chip": null,
    "fornavn": "Arif",
-   "gw_poeng": 23,
+   "gw_poeng": 36,
    "har_beste_gw": false,
    "har_verste_gw": true,
    "kaptein": "Ødegaard",
@@ -659,23 +647,19 @@
     {
      "kaptein": false,
      "lag_kode": 3,
-     "motstander": [
-      "MUN (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Raya",
-     "poeng": 0,
+     "poeng": 2,
      "posisjon": 1,
-     "spilt": false,
+     "spilt": true,
      "type": 1,
      "vise": false
     },
     {
      "kaptein": false,
      "lag_kode": 3,
-     "motstander": [
-      "MUN (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Calafiori",
      "poeng": 0,
@@ -752,7 +736,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "Groß",
-     "poeng": 2,
+     "poeng": 8,
      "posisjon": 8,
      "spilt": true,
      "type": 3,
@@ -761,14 +745,12 @@
     {
      "kaptein": true,
      "lag_kode": 3,
-     "motstander": [
-      "MUN (H)"
-     ],
+     "motstander": null,
      "mult": 2,
      "navn": "Ødegaard",
-     "poeng": 0,
+     "poeng": 4,
      "posisjon": 9,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -790,7 +772,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "Kostoulas",
-     "poeng": 1,
+     "poeng": 2,
      "posisjon": 11,
      "spilt": true,
      "type": 4,
@@ -828,7 +810,7 @@
      "motstander": null,
      "mult": 0,
      "navn": "O'Nien",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 14,
      "spilt": true,
      "type": 2,
@@ -840,7 +822,7 @@
      "motstander": null,
      "mult": 0,
      "navn": "Tarkowski",
-     "poeng": 1,
+     "poeng": 3,
      "posisjon": 15,
      "spilt": true,
      "type": 2,
@@ -854,7 +836,7 @@
    "bytter": [],
    "chip": null,
    "fornavn": "Tobias",
-   "gw_poeng": 34,
+   "gw_poeng": 61,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Evanilson",
@@ -867,7 +849,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "Verbruggen",
-     "poeng": 1,
+     "poeng": 8,
      "posisjon": 1,
      "spilt": true,
      "type": 1,
@@ -879,7 +861,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "De Cuyper",
-     "poeng": 1,
+     "poeng": 14,
      "posisjon": 2,
      "spilt": true,
      "type": 2,
@@ -888,9 +870,7 @@
     {
      "kaptein": false,
      "lag_kode": 3,
-     "motstander": [
-      "MUN (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Calafiori",
      "poeng": 0,
@@ -902,14 +882,12 @@
     {
      "kaptein": false,
      "lag_kode": 3,
-     "motstander": [
-      "MUN (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "J.Timber",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 4,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     },
@@ -943,7 +921,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "Groß",
-     "poeng": 2,
+     "poeng": 8,
      "posisjon": 7,
      "spilt": true,
      "type": 3,
@@ -1014,14 +992,12 @@
     {
      "kaptein": false,
      "lag_kode": 1,
-     "motstander": [
-      "ARS (A)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "B.Fernandes",
-     "poeng": 0,
+     "poeng": 15,
      "posisjon": 13,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -1045,7 +1021,7 @@
      "motstander": null,
      "mult": 0,
      "navn": "Diop",
-     "poeng": 1,
+     "poeng": 2,
      "posisjon": 15,
      "spilt": true,
      "type": 2,
@@ -1059,7 +1035,7 @@
    "bytter": [],
    "chip": null,
    "fornavn": "Erik",
-   "gw_poeng": 51,
+   "gw_poeng": 80,
    "har_beste_gw": false,
    "har_verste_gw": true,
    "kaptein": "Haaland",
@@ -1072,7 +1048,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "Verbruggen",
-     "poeng": 1,
+     "poeng": 8,
      "posisjon": 1,
      "spilt": true,
      "type": 1,
@@ -1084,7 +1060,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "De Cuyper",
-     "poeng": 1,
+     "poeng": 14,
      "posisjon": 2,
      "spilt": true,
      "type": 2,
@@ -1105,9 +1081,7 @@
     {
      "kaptein": false,
      "lag_kode": 3,
-     "motstander": [
-      "MUN (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Calafiori",
      "poeng": 0,
@@ -1119,14 +1093,12 @@
     {
      "kaptein": false,
      "lag_kode": 3,
-     "motstander": [
-      "MUN (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Ødegaard",
-     "poeng": 0,
+     "poeng": 2,
      "posisjon": 5,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -1148,7 +1120,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "Gomez",
-     "poeng": 9,
+     "poeng": 16,
      "posisjon": 7,
      "spilt": true,
      "type": 3,
@@ -1224,7 +1196,7 @@
      "motstander": null,
      "mult": 0,
      "navn": "O'Shea",
-     "poeng": 1,
+     "poeng": 2,
      "posisjon": 13,
      "spilt": true,
      "type": 2,
@@ -1267,7 +1239,7 @@
    ],
    "chip": null,
    "fornavn": "Thomas",
-   "gw_poeng": 45,
+   "gw_poeng": 71,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Mateta",
@@ -1292,7 +1264,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "De Cuyper",
-     "poeng": 1,
+     "poeng": 14,
      "posisjon": 2,
      "spilt": true,
      "type": 2,
@@ -1316,7 +1288,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "Vuskovic",
-     "poeng": 1,
+     "poeng": 6,
      "posisjon": 4,
      "spilt": true,
      "type": 2,
@@ -1352,7 +1324,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "Groß",
-     "poeng": 2,
+     "poeng": 8,
      "posisjon": 7,
      "spilt": true,
      "type": 3,
@@ -1390,7 +1362,7 @@
      "motstander": null,
      "mult": 2,
      "navn": "Mateta",
-     "poeng": 2,
+     "poeng": 4,
      "posisjon": 10,
      "spilt": true,
      "type": 4,
@@ -1423,14 +1395,12 @@
     {
      "kaptein": false,
      "lag_kode": 1,
-     "motstander": [
-      "ARS (A)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "B.Fernandes",
-     "poeng": 0,
+     "poeng": 15,
      "posisjon": 13,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -1468,7 +1438,7 @@
    "bytter": [],
    "chip": null,
    "fornavn": "Per Olav",
-   "gw_poeng": 12,
+   "gw_poeng": 38,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Cunha",
@@ -1514,14 +1484,12 @@
     {
      "kaptein": false,
      "lag_kode": 3,
-     "motstander": [
-      "MUN (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Gabriel",
-     "poeng": 0,
+     "poeng": 3,
      "posisjon": 4,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     },
@@ -1540,14 +1508,12 @@
     {
      "kaptein": true,
      "lag_kode": 1,
-     "motstander": [
-      "ARS (A)"
-     ],
+     "motstander": null,
      "mult": 2,
      "navn": "Cunha",
-     "poeng": 0,
+     "poeng": 2,
      "posisjon": 6,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -1566,28 +1532,24 @@
     {
      "kaptein": false,
      "lag_kode": 1,
-     "motstander": [
-      "ARS (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "B.Fernandes",
-     "poeng": 0,
+     "poeng": 15,
      "posisjon": 8,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": true
     },
     {
      "kaptein": false,
      "lag_kode": 3,
-     "motstander": [
-      "MUN (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Tzolis",
-     "poeng": 0,
+     "poeng": 6,
      "posisjon": 9,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -1635,7 +1597,7 @@
      "motstander": null,
      "mult": 0,
      "navn": "Meunier",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 13,
      "spilt": true,
      "type": 2,
@@ -1647,7 +1609,7 @@
      "motstander": null,
      "mult": 0,
      "navn": "Dewsbury-Hall",
-     "poeng": 1,
+     "poeng": 2,
      "posisjon": 14,
      "spilt": true,
      "type": 3,
@@ -1673,7 +1635,7 @@
    "bytter": [],
    "chip": null,
    "fornavn": "Visar",
-   "gw_poeng": 36,
+   "gw_poeng": 56,
    "har_beste_gw": true,
    "har_verste_gw": false,
    "kaptein": "Haaland",
@@ -1697,9 +1659,7 @@
     {
      "kaptein": false,
      "lag_kode": 3,
-     "motstander": [
-      "MUN (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Saliba",
      "poeng": 0,
@@ -1714,7 +1674,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "De Cuyper",
-     "poeng": 1,
+     "poeng": 14,
      "posisjon": 3,
      "spilt": true,
      "type": 2,
@@ -1723,9 +1683,7 @@
     {
      "kaptein": false,
      "lag_kode": 3,
-     "motstander": [
-      "MUN (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Calafiori",
      "poeng": 0,
@@ -1766,7 +1724,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "Groß",
-     "poeng": 2,
+     "poeng": 8,
      "posisjon": 7,
      "spilt": true,
      "type": 3,
@@ -1790,7 +1748,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "Barry",
-     "poeng": 1,
+     "poeng": 2,
      "posisjon": 9,
      "spilt": true,
      "type": 4,
