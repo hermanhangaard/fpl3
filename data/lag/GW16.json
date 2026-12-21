@@ -5,7 +5,7 @@
    "bytter": [],
    "chip": "Triple Captain",
    "fornavn": "Hans Christian",
-   "gw_poeng": 93,
+   "gw_poeng": 95,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Haaland",
@@ -123,14 +123,12 @@
     {
      "kaptein": false,
      "lag_kode": 7,
-     "motstander": [
-      "CHE (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "N.Jackson",
-     "poeng": 0,
+     "poeng": 2,
      "posisjon": 10,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": false
     },
@@ -219,7 +217,7 @@
    ],
    "chip": null,
    "fornavn": "Magnus Nordby",
-   "gw_poeng": 77,
+   "gw_poeng": 79,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Haaland",
@@ -325,14 +323,12 @@
     {
      "kaptein": false,
      "lag_kode": 8,
-     "motstander": [
-      "AVL (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Rogers",
-     "poeng": 0,
+     "poeng": 2,
      "posisjon": 9,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -375,14 +371,12 @@
     {
      "kaptein": false,
      "lag_kode": 7,
-     "motstander": [
-      "CHE (A)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "N.Jackson",
-     "poeng": 0,
+     "poeng": 2,
      "posisjon": 13,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": false
     },
@@ -414,7 +408,7 @@
    "verste_gw_nr": 8
   },
   "314055": {
-   "beste_gw_nr": 2,
+   "beste_gw_nr": 16,
    "bytter": [
     {
      "inn": "Hill",
@@ -427,8 +421,8 @@
    ],
    "chip": "Bench Boost",
    "fornavn": "Morten",
-   "gw_poeng": 117,
-   "har_beste_gw": false,
+   "gw_poeng": 119,
+   "har_beste_gw": true,
    "har_verste_gw": false,
    "kaptein": "Haaland",
    "lagnavn": "Morten's Team",
@@ -581,14 +575,12 @@
     {
      "kaptein": false,
      "lag_kode": 8,
-     "motstander": [
-      "AVL (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Rogers",
-     "poeng": 0,
+     "poeng": 2,
      "posisjon": 13,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -637,7 +629,7 @@
    ],
    "chip": null,
    "fornavn": "Arif",
-   "gw_poeng": 36,
+   "gw_poeng": 38,
    "har_beste_gw": false,
    "har_verste_gw": true,
    "kaptein": "Ødegaard",
@@ -695,14 +687,12 @@
     {
      "kaptein": false,
      "lag_kode": 8,
-     "motstander": [
-      "AVL (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Rogers",
-     "poeng": 0,
+     "poeng": 2,
      "posisjon": 5,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -793,14 +783,12 @@
     {
      "kaptein": false,
      "lag_kode": 8,
-     "motstander": [
-      "AVL (H)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "João Pedro",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 13,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": false
     },
@@ -836,7 +824,7 @@
    "bytter": [],
    "chip": null,
    "fornavn": "Tobias",
-   "gw_poeng": 61,
+   "gw_poeng": 63,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Evanilson",
@@ -954,14 +942,12 @@
     {
      "kaptein": false,
      "lag_kode": 7,
-     "motstander": [
-      "CHE (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "N.Jackson",
-     "poeng": 0,
+     "poeng": 2,
      "posisjon": 10,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": false
     },
@@ -1004,14 +990,12 @@
     {
      "kaptein": false,
      "lag_kode": 7,
-     "motstander": [
-      "CHE (A)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Mbaye",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 14,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -1035,7 +1019,7 @@
    "bytter": [],
    "chip": null,
    "fornavn": "Erik",
-   "gw_poeng": 80,
+   "gw_poeng": 83,
    "har_beste_gw": false,
    "har_verste_gw": true,
    "kaptein": "Haaland",
@@ -1129,14 +1113,12 @@
     {
      "kaptein": false,
      "lag_kode": 8,
-     "motstander": [
-      "AVL (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Palmer",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 8,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": true
     },
@@ -1167,14 +1149,12 @@
     {
      "kaptein": false,
      "lag_kode": 7,
-     "motstander": [
-      "CHE (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "N.Jackson",
-     "poeng": 0,
+     "poeng": 2,
      "posisjon": 11,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": false
     },
@@ -1239,7 +1219,7 @@
    ],
    "chip": null,
    "fornavn": "Thomas",
-   "gw_poeng": 71,
+   "gw_poeng": 73,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Mateta",
@@ -1345,14 +1325,12 @@
     {
      "kaptein": false,
      "lag_kode": 7,
-     "motstander": [
-      "CHE (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "N.Jackson",
-     "poeng": 0,
+     "poeng": 2,
      "posisjon": 9,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": false
     },
@@ -1419,9 +1397,7 @@
     {
      "kaptein": false,
      "lag_kode": 8,
-     "motstander": [
-      "AVL (H)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Lacroix",
      "poeng": 0,
@@ -1438,7 +1414,7 @@
    "bytter": [],
    "chip": null,
    "fornavn": "Per Olav",
-   "gw_poeng": 38,
+   "gw_poeng": 39,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Cunha",
@@ -1556,14 +1532,12 @@
     {
      "kaptein": false,
      "lag_kode": 8,
-     "motstander": [
-      "AVL (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "João Pedro",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 10,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": false
     },
@@ -1635,8 +1609,8 @@
    "bytter": [],
    "chip": null,
    "fornavn": "Visar",
-   "gw_poeng": 56,
-   "har_beste_gw": true,
+   "gw_poeng": 66,
+   "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Haaland",
    "lagnavn": "Vizzards",
@@ -1645,14 +1619,12 @@
     {
      "kaptein": false,
      "lag_kode": 7,
-     "motstander": [
-      "CHE (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Suzuki",
-     "poeng": 0,
+     "poeng": 7,
      "posisjon": 1,
-     "spilt": false,
+     "spilt": true,
      "type": 1,
      "vise": false
     },
@@ -1695,14 +1667,12 @@
     {
      "kaptein": false,
      "lag_kode": 8,
-     "motstander": [
-      "AVL (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Palmer",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 5,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -1757,14 +1727,12 @@
     {
      "kaptein": false,
      "lag_kode": 7,
-     "motstander": [
-      "CHE (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "N.Jackson",
-     "poeng": 0,
+     "poeng": 2,
      "posisjon": 10,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": false
     },
@@ -1795,14 +1763,12 @@
     {
      "kaptein": false,
      "lag_kode": 8,
-     "motstander": [
-      "AVL (H)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Rogers",
-     "poeng": 0,
+     "poeng": 2,
      "posisjon": 13,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
