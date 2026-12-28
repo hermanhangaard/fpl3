@@ -1398,7 +1398,7 @@
    "bytter": [],
    "chip": null,
    "fornavn": "Per Olav",
-   "gw_poeng": 49,
+   "gw_poeng": 59,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Cunha",
@@ -1431,24 +1431,12 @@
     },
     {
      "kaptein": false,
-     "lag_kode": 43,
-     "motstander": null,
-     "mult": 1,
-     "navn": "Guéhi",
-     "poeng": 2,
-     "posisjon": 3,
-     "spilt": true,
-     "type": 2,
-     "vise": false
-    },
-    {
-     "kaptein": false,
      "lag_kode": 3,
      "motstander": null,
      "mult": 1,
      "navn": "Gabriel",
      "poeng": 2,
-     "posisjon": 4,
+     "posisjon": 3,
      "spilt": true,
      "type": 2,
      "vise": false
@@ -1460,22 +1448,46 @@
      "mult": 1,
      "navn": "Kayode",
      "poeng": 6,
+     "posisjon": 4,
+     "spilt": true,
+     "type": 2,
+     "vise": false
+    },
+    {
+     "kaptein": false,
+     "lag_kode": 43,
+     "motstander": null,
+     "mult": 1,
+     "navn": "Guéhi",
+     "poeng": 2,
      "posisjon": 5,
      "spilt": true,
      "type": 2,
      "vise": false
     },
     {
-     "kaptein": true,
+     "kaptein": false,
+     "lag_kode": 11,
+     "motstander": null,
+     "mult": 1,
+     "navn": "Dewsbury-Hall",
+     "poeng": 2,
+     "posisjon": 6,
+     "spilt": true,
+     "type": 3,
+     "vise": false
+    },
+    {
+     "kaptein": false,
      "lag_kode": 1,
      "motstander": null,
      "mult": 2,
-     "navn": "Cunha",
-     "poeng": 0,
-     "posisjon": 6,
-     "spilt": false,
+     "navn": "B.Fernandes",
+     "poeng": 12,
+     "posisjon": 7,
+     "spilt": true,
      "type": 3,
-     "vise": false
+     "vise": true
     },
     {
      "kaptein": false,
@@ -1484,22 +1496,10 @@
      "mult": 1,
      "navn": "Szoboszlai",
      "poeng": 10,
-     "posisjon": 7,
-     "spilt": true,
-     "type": 3,
-     "vise": false
-    },
-    {
-     "kaptein": false,
-     "lag_kode": 1,
-     "motstander": null,
-     "mult": 1,
-     "navn": "B.Fernandes",
-     "poeng": 6,
      "posisjon": 8,
      "spilt": true,
      "type": 3,
-     "vise": true
+     "vise": false
     },
     {
      "kaptein": false,
@@ -1515,11 +1515,11 @@
     },
     {
      "kaptein": false,
-     "lag_kode": 8,
+     "lag_kode": 94,
      "motstander": null,
      "mult": 1,
-     "navn": "João Pedro",
-     "poeng": 17,
+     "navn": "Thiago",
+     "poeng": 2,
      "posisjon": 10,
      "spilt": true,
      "type": 4,
@@ -1527,13 +1527,13 @@
     },
     {
      "kaptein": false,
-     "lag_kode": 4,
+     "lag_kode": 8,
      "motstander": null,
      "mult": 1,
-     "navn": "Wissa",
-     "poeng": 0,
+     "navn": "João Pedro",
+     "poeng": 17,
      "posisjon": 11,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": false
     },
@@ -1562,26 +1562,26 @@
      "vise": false
     },
     {
-     "kaptein": false,
-     "lag_kode": 11,
+     "kaptein": true,
+     "lag_kode": 1,
      "motstander": null,
      "mult": 0,
-     "navn": "Dewsbury-Hall",
-     "poeng": 2,
+     "navn": "Cunha",
+     "poeng": 0,
      "posisjon": 14,
-     "spilt": true,
+     "spilt": false,
      "type": 3,
      "vise": false
     },
     {
      "kaptein": false,
-     "lag_kode": 94,
+     "lag_kode": 4,
      "motstander": null,
      "mult": 0,
-     "navn": "Thiago",
-     "poeng": 2,
+     "navn": "Wissa",
+     "poeng": 0,
      "posisjon": 15,
-     "spilt": true,
+     "spilt": false,
      "type": 4,
      "vise": false
     }
@@ -1801,6 +1801,6 @@
    "verste_gw_nr": 11
   }
  },
- "ferdig": false,
+ "ferdig": true,
  "gw": 17
 }
